@@ -1,0 +1,1 @@
+A startup unveiled a robot that folds laundry and loads a dishwasher using computer vision and a pair of mechanical arms. The machine learns new household tasks by watching video demonstrations. The founders hope to sell the robot to hotels and hospitals before offering it to home buyers.

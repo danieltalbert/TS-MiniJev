@@ -1,0 +1,1 @@
+The software update fixes a security flaw that allowed hackers to access user accounts without a password. Engineers urge everyone to install the patch immediately and enable two factor authentication. The vulnerability was reported by an independent researcher through the company bug bounty program.

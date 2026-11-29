@@ -1,0 +1,1 @@
+The open source database released a major new version with faster queries and built in replication. Developers praised the release notes for documenting every breaking change in detail. The project, maintained by volunteers around the world, now powers millions of websites and mobile applications.

@@ -1,0 +1,1 @@
+Researchers trained a machine learning model that can detect plant diseases from a single photograph of a leaf. The system reached ninety six percent accuracy in field tests and runs entirely on a cheap mobile phone. Farmers could use the app to catch infections before they spread through a crop.
